@@ -3,9 +3,13 @@ body
     margin: 0;
 }
 
-.header
+.top
 {
     background-color: #1F2937;
+}
+
+.header
+{
     display: flex;
     justify-content: space-between;
     padding-left: 150px;
