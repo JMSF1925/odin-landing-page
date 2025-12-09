@@ -6,14 +6,14 @@ body
 .top
 {
     background-color: #1F2937;
+    padding-left: 150px;
+    padding-right: 150px;
 }
 
 .header
 {
     display: flex;
     justify-content: space-between;
-    padding-left: 150px;
-    padding-right: 150px;
     align-items: center;
 }
 
@@ -42,4 +42,15 @@ h1
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
+}
+
+.secondary
+{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.hero
+{
+    display: flex;
 }
