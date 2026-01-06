@@ -79,3 +79,16 @@ h1
     background-color: #E5E7EB;
     padding: 130px 190px;
 }
+
+.informations
+{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.illustration
+{
+    width: 30px;
+    height: 30px;
+}
